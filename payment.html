@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart & Payment</title>
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+   <style>
+    .btn1{
+     display: inline-block;
+    background-color: grey;
+    color: #0f0f0f;
+    padding: 8px 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    font-size:15px;
+    justify-content: center;
+    margin-left:20px;
+   }
+   #qty{
+     display: inline-block;
+    background-color: grey;
+    color: #0f0f0f;
+    padding: 3px 3px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    font-size:14px;
+    justify-content: center;
+   }
+   .btn1:hover {
+    background-color:rgb(94, 93, 93);
+    cursor: pointer;
+}
+    .checkout{
+     display: inline-block;
+    background-color: grey;
+    color: #0f0f0f;
+    padding: 8px 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    font-size:15px;
+    justify-content: center;
+    margin-left:20px;
+   }
+     .checkout:hover {
+    background-color:rgb(94, 93, 93);
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+      <h2>Checkouts & Bills</h2>
+  <label id= "price" value="150">Unit Price:150 </label><br><br>
+  
+
+  <label>Gaming Hours: </label>
+  <input type="number" id="qty" value="1" min ='1' max='10' required><br><br>
+
+  <button class="btn1" onclick="calculateTotal()">Total Bill!</button>
+
+  <h3>Total: ₹<span id="total">0</span></h3>
+  <p id="warning" style="color:red;"></p>
+
+  <script>
+    function calculateTotal() {
+      let price = document.getElementById("price").value;
+      let qty = parseInt(document.getElementById("qty").value);
+      let warning = document.getElementById("warning");
+      if(qty > 10){
+        warning.innerText = "Maximum Gaming Hours is 10!";
+        qty=1;
+        document.getElementById("qty").value=1;
+      }
+      else{
+        warning.innerText = '';
+      }
+      let total = 150 * qty;
+      document.getElementById("total").innerText = total.toFixed(2);
+    }
+  </script>
+  <form action="/checkout.html" method='get' id="check">
+  <button type="submit" class="checkout" id="checkout">Checkout</button>
+</form>
+</body>
+</html>

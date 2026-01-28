@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VE Games - Games That Thrills your Life!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Virtual Escapes Gaming - Games That Thrills You</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#systems">Our Systems</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h2>Level Up Your Fun!</h2>
+                <p>Book your ultimate gaming session with us. We've got the best consoles and a high-energy atmosphere.</p>
+                <a href="#booking" class="btn">Book a Slot!</a>
+            </div>
+        </section>
+
+        <section id="systems" class="systems-section">
+            <div class="container">
+                <h2>Our Gaming Toolkit </h2>
+                <div class="system-grid">
+                    <div class="system-card">
+                        <img src="https://via.placeholder.com/300x200?text=PS5" alt="PlayStation 5">
+                        <h3>PlayStation 5</h3>
+                        <p>Experience lightning-fast loading and a new generation of incredible PlayStation games.</p>
+                        <h5>Games Include :</h5>
+                        <ul type ="circle">
+                            <li><b><i>Grand-Theft Auto - All Versions...<i></b></li>
+                            <li><i><b>FiFa - All Versions....</b></i></li>
+                            <li><i><b>Marvel's Spider Man-2</b></i></li>
+                            <li><i><b>Tekken's All Modes...</b></i></li>
+                            <p><i>And Many More....</i><p>
+                            </ul>
+                    </div>
+                    <div class="system-card">
+                        <img src="https://via.placeholder.com/300x200?text=PS4" alt="PlayStation 4">
+                        <h3>PlayStation 4</h3>
+                        <p>Enjoy a massive library of games with friends on one of the best-selling consoles of all time.</p>
+                        <h5>Games Include :</h5>
+                        <ul type ="circle">
+                            <li><b><i>Grand-Theft Auto -V..<i></b></li>
+                            <li><i><b>FiFa-24</b></i></li>
+                            <li><i><b>The Last Of Us</b></i></li>
+                            <li><i><b>God Of War-III</b></i></li>
+                            <p><i>And Many More...</i><p>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="booking-section">
+            <div class="container">
+                <h2>Book Your Gaming Time</h2>
+                <p>Choose your console, date, and a minimum of a 1-hour slot.</p>
+                <form action ="/payment.html" method = 'get'  id="booking-form">
+                    <div class="form-group">
+                        <label for="console">Choose Your Console:</label>
+                        <select id="console" name="console" required>
+                            <option value="">--Select a Console--</option>
+                            <option value="ps5">PS5</option>
+                            <option value="ps4">PS4</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Select a Date:</label>
+                        <input type="date" id="date" name="date" min="02/10/2025"  required>
+                    </div>
+                    <div class="form-group">
+                        <label for="hours">Number of Hours (1-10):</label>
+                        <input type="number" id="hours" name="hours" min="1" max="10" placeholder="1" required>
+                    </div>
+                    <button type="submit" class="btn1">Proceed to Payment</button>
+                </form>
+                <div class="confirmation" id="confirmation"></div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Find Us!</h2>
+                <p>Absolute Gaming is located at:</p>
+                <address>
+                    8/9 Jagriti Vihar, Garh Road, Meerut
+                </address>
+                <div class="map-placeholder">
+                    <p>Map Placeholder</p>
+                </div>
+                <p>For More Details.Contact Us..</p>
+                <p><strong>Contact:</strong>7906679977</p>
+            </div>
+        </section>
+    </main>
+       
+       <section id="refund-policy" class="refund">
+        <div class="refund1">
+            <h2>Refund Policy!</h2>
+            <ul type="circle">
+                <li><i><b>70% Of Your Payment is refunded Only Within 2 hours From your booking time.</b><i></li>
+                <li><i><b>30% Of Your Payment is refunded Only Within 5 hours From your booking time.</b><i></li>
+                <li><i><b>None Of Your Payment is refunded after 5 hours From your booking time.</b><i></li>
+            </ul>
+        </div> 
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Absolute Gaming. All Rights Are Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

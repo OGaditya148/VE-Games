@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart & Payment</title>
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .btn1{
+     display: inline-block;
+    background-color: grey;
+    color: #0f0f0f;
+    padding: 8px 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    font-size:15px;
+    justify-content: center;
+    margin-left:200px;
+   }
+   .btn1:hover {
+    background-color:rgb(94, 93, 93);
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <h2>Please Enter Your Debit Card Details Carefully!...</h2>
+    <label for="text">Bank Name: </label>
+    <input type="text" id="name"  placeholder="Enter your Bank Name..." required>
+     <label for="text">Account No.: </label>
+    <input type="text" id="acc"  placeholder="xxxxxxxxxx" required>
+     <label for="text">Cvv: </label>
+    <input type="text" id="cvv"  placeholder="xxx" required>
+    <button type="submit" class="btn1">Submit</button>
+</body>
+</html>

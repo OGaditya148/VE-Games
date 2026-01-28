@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Page...</title>
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      .submit{
+     display: inline-block;
+    background-color: grey;
+    color: #0f0f0f;
+    padding: 8px 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    font-size:15px;
+    justify-content: center;
+    margin:30px;
+    margin-left:560px;
+   }
+     .submit:hover {
+    background-color:rgb(94, 93, 93);
+    cursor: pointer;
+}
+.container{
+    text-align:center;
+    padding:30px;
+}
+.container1{
+    text-align:center;
+    padding:30px;
+}
+.container2{
+    text-align:center;
+    padding:30px;
+}
+h2{
+    text-align:center;
+    margin:20px;
+    padding:10px;
+}
+.scanner {
+    background-color: #262626;
+    width: 30%;
+    height: 350px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed grey;
+    margin-left:420px;
+}
+
+ </style>
+
+</head>
+<body>
+    <h2>Checkout</h2>
+    <div class="scanner">
+        <img src="qr.jpg" alt="QR Scanner" width=50px height=100px>
+     </div>
+    <button class="submit" onclick="TransSuccess()">Scan to Pay</button>
+</body>
+</html>
